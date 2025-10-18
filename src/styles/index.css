@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ...existing code... */
+/* Küçük düzenlemeler */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  overflow: hidden; /* prevent page scrolling (horizontal + vertical) for PWA shell */
+}
+
+/* ensure expo web root fills viewport without scroll */
+#__next, .expo-root {
+  height: 100%;
+  overflow: hidden;
+}
