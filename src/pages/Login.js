@@ -107,21 +107,27 @@ export default function Login({ navigation }) {
               <Button
                 mode="contained"
                 onPress={handleSubmit}
-                buttonColor="#08a189" /* lively teal */
+                buttonColor="#071733" /* match background midnight */
                 contentStyle={{ paddingVertical: 10 }}
                 style={{ borderRadius: 14, marginTop: 18 }}
-                labelStyle={{ fontWeight: '700', fontSize: 16 }}
+                labelStyle={{ fontWeight: '700', fontSize: 16, color: '#ffffff' }}
               >
                 Giriş Yap
               </Button>
 
+              {/* Mock Google sign-in button (visual only) */}
               <Button
-                mode="text"
-                onPress={() => navigation.navigate('Home')}
-                textColor="#06283D"
-                style={{ marginTop: 8 }}
+                mode="contained"
+                onPress={() => {
+                  console.log('Mock: Google sign-in clicked');
+                }}
+                icon={() => <MaterialCommunityIcons name="google" size={18} color="#ffffff" />}
+                buttonColor="#071733"
+                contentStyle={{ paddingVertical: 8 }}
+                style={{ borderRadius: 14, marginTop: 12 }}
+                labelStyle={{ color: '#ffffff', fontWeight: '600' }}
               >
-                Deneme için Home'a git
+                Google ile giriş yap
               </Button>
             </View>
           </Card.Content>
